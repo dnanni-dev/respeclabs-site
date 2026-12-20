@@ -229,6 +229,20 @@
   .step h3{font-size:20px;letter-spacing:-.01em}
   .step p{color:var(--muted);font-size:15px;margin-top:4px}
 
+  /* Party reviews (testimonials) */
+  .swipe-hint{display:none;margin-top:14px;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+  .reviews{display:block;columns:3;column-gap:20px}
+  .review{break-inside:avoid;margin:0 0 20px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:16px;transition:border-color .2s}
+  .review:hover{border-color:var(--brand)}
+  .review .qm{font-family:var(--head);font-weight:700;font-size:44px;line-height:.6;height:20px;color:var(--gold)}
+  .review h3{font-size:21px;line-height:1.25;letter-spacing:-.01em}
+  .review blockquote p{color:var(--muted);font-size:15.5px}
+  .review blockquote p+p{margin-top:10px}
+  .review figcaption{display:flex;align-items:center;gap:14px;padding-top:16px;border-top:1px solid var(--line)}
+  .review .av{flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:10px;background:var(--brand-tint);border:1px solid var(--brand);font-family:var(--mono);font-weight:700;font-size:14px;color:var(--brand-2)}
+  .review figcaption b{display:block;font-family:var(--head);font-weight:700;font-size:16px}
+  .review figcaption span{display:block;font-family:var(--mono);font-size:12px;letter-spacing:.03em;color:var(--muted)}
+
   /* CTA */
   .cta{padding:112px 0}
   .cta-box{position:relative;overflow:hidden;display:flex;justify-content:space-between;align-items:center;gap:40px;padding:72px;border-radius:28px;border:1px solid var(--brand);background:linear-gradient(90deg,#101A2E,#16324A)}
@@ -298,7 +312,7 @@
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 
   /* Responsive */
-  @media (max-width:1260px){.classes{grid-template-columns:1fr 1fr}}
+  @media (max-width:1260px){.classes{grid-template-columns:1fr 1fr}.reviews{columns:2}}
   @media (max-width:1080px){
     .hero .wrap{grid-template-columns:1fr;gap:48px}
     .profile-sec .wrap{grid-template-columns:1fr;gap:48px}
@@ -330,6 +344,10 @@
     .row-guilds b{font-size:min(13px,calc((100vw - 84px) / 28.4))}
     .row-class,.row-link{align-items:flex-start}
     .step{padding:18px;gap:14px}
+    .reviews{columns:auto;display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(var(--gutter)*-1);padding:0 var(--gutter) 8px;scroll-padding:0 var(--gutter);scrollbar-width:none;align-items:flex-start}
+    .reviews::-webkit-scrollbar{display:none}
+    .review{flex:0 0 86%;margin:0;scroll-snap-align:start;padding:22px}
+    .swipe-hint{display:block}
     .cta-box{padding:36px 24px;border-radius:20px}
     .cta-copy img{height:46px}
     .contact{flex-basis:auto;width:100%;padding:20px}
@@ -355,6 +373,7 @@
       <a href="#services">Services</a>
       <a href="#about">About</a>
       <a href="#process">Process</a>
+      <a href="#reviews">Reviews</a>
       <a class="btn btn-primary btn-sm" href="#contact">Contact</a>
     </div>
   </div>
@@ -457,6 +476,63 @@
   </div>
 </section>
 
+<section id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow"><img class="mark" src="assets/logo/symbol/symbol.svg?v=3" alt="">Party reviews</div>
+        <h2>Word from the party.</h2>
+      </div>
+      <p>Designers, leads, and founders on what it's like to level up with Dan.</p>
+    </div>
+    <div class="reviews">
+      <figure class="review">
+        <span class="qm" aria-hidden="true">“</span>
+        <h3>Someone who raises up everyone around him.</h3>
+        <blockquote><p>I had the pleasure of working with Dan at BGS over a few projects and can say he's easily one of the best people I've worked alongside. He's sharp, thoughtful, fun, and most importantly someone who raises up everyone around him. Dan was my mentor, helping me on my journey from Mid to Senior level. He would give great advice whenever I needed it, helping me understand not only the design-side but people-side of game development. He was also willing to let me try and fail on my own, which genuinely improved my abilities overall.</p><p>I learned a lot from Dan and think any team would benefit from having him.</p></blockquote>
+        <figcaption><span class="av" aria-hidden="true">AH</span><div><b>Austin House</b><span>Senior Systems Designer, Bethesda</span></div></figcaption>
+      </figure>
+      <figure class="review">
+        <span class="qm" aria-hidden="true">“</span>
+        <h3>Phenomenal career guidance.</h3>
+        <blockquote><p>As my design director, I always appreciated 1 on 1s with Dan where his decades of experience in the games industry gave me phenomenal career guidance. He took time from his very busy schedule to do his due diligence and reach out to my peers for their opinions on my strengths and weaknesses, culminating in a thorough, accurate, and valuable list of ways I can continue to grow as a game designer. He always approached these conversations from a “person first” perspective and sought to give me the best advice as an individual, which was incredibly valuable to me as I'm still fairly fresh into my career. Dan is personable, oozes creativity, and has an amazing skill at spotting problems with designs (even from basic paper maps!) long before there is anything to show in the editor.</p></blockquote>
+        <figcaption><span class="av" aria-hidden="true">GE</span><div><b>Gabe Eubanks</b><span>Level Designer, Games From Beyond</span></div></figcaption>
+      </figure>
+      <figure class="review">
+        <span class="qm" aria-hidden="true">“</span>
+        <h3>I feel much more confident in what my team and I are building.</h3>
+        <blockquote><p>Dan helped me work through creative blocks and gave me great advice on constructing a pitch deck for my game. I feel much more confident in what my team and I are building after working with him!</p></blockquote>
+        <figcaption><span class="av" aria-hidden="true">BB</span><div><b>Bonnie</b><span>Indie game developer</span></div></figcaption>
+      </figure>
+      <figure class="review">
+        <span class="qm" aria-hidden="true">“</span>
+        <h3>He helped me move up to a senior position.</h3>
+        <blockquote><p>I had the privilege of working with Dan at Bethesda for more than four years.</p><p>Dan is a skilled mentor, taking the time to listen and give meaningful advice, while not afraid to give critiques when required. He helped me move up to a senior position and prepared me for my own leadership roles thanks to his mentorship.</p><p>He is also an excellent lead, trusting designers once they've earned that trust, giving them room to make their own decisions while still guiding and making sure their designs meet the goals and needs of the game. Dan is not afraid to stand up for his designs and designers. He is a pleasure to work with, with contagious energy and a positive realistic outlook. I'd be more than happy to work with Dan again in the future.</p></blockquote>
+        <figcaption><span class="av" aria-hidden="true">SC</span><div><b>Sam Combs</b><span>Creative Lead, Bethesda Game Studios</span></div></figcaption>
+      </figure>
+      <figure class="review">
+        <span class="qm" aria-hidden="true">“</span>
+        <h3>Invaluable for growing my skills as a designer.</h3>
+        <blockquote><p>I had the opportunity to work for Dan at Games From Beyond as a level designer, with him as my Design Director. Dan’s mentorship was invaluable for growing my skills as a designer and for putting me on a path to seniority. He has a deep pool of experience and wisdom to pull from, and is always willing to share that wisdom with those who seek it. I would 100% work with Dan again, and would consider anyone who has access to his mentorship to be lucky to have it!</p></blockquote>
+        <figcaption><span class="av" aria-hidden="true">SH</span><div><b>Sean Hollinshead</b><span>Level Designer, Games From Beyond</span></div></figcaption>
+      </figure>
+      <figure class="review">
+        <span class="qm" aria-hidden="true">“</span>
+        <h3>He brings out people's strengths.</h3>
+        <blockquote><p>Dan was an amazing mentor to work alongside. He has a great ability to recognize and bring out people's strengths while also creating opportunities for them to further develop and level up those skills. During my time as an associate, he was an amazing person to talk to because of how transparent and authentic he was. As an associate, it can sometimes feel intimidating to open up to those in higher positions. However, with Dan, I never felt that way. Over time, I was able to build the confidence to communicate with seniors and directors without feeling hesitant.</p></blockquote>
+        <figcaption><span class="av" aria-hidden="true">CL</span><div><b>Chengheng Liang</b><span>Level Designer, Games From Beyond</span></div></figcaption>
+      </figure>
+      <figure class="review">
+        <span class="qm" aria-hidden="true">“</span>
+        <h3>Dan's support really made an impact on me.</h3>
+        <blockquote><p>I worked under Dan as a designer while he was the senior design director at Games From Beyond. Dan is a great mentor with lots of experience and insight. He helped guide and support me in my career and always took the time to explain things in an easy to digest way. Dan's support really made an impact on me while working under him, and I am so thankful for it.</p></blockquote>
+        <figcaption><span class="av" aria-hidden="true">RM</span><div><b>Rebecca McManamy</b><span>Quest Designer, Games From Beyond</span></div></figcaption>
+      </figure>
+    </div>
+    <p class="swipe-hint" aria-hidden="true">Swipe for more →</p>
+  </div>
+</section>
+
 <div class="cta" id="contact">
   <div class="wrap">
     <div class="cta-box">
@@ -497,7 +573,7 @@
     <div class="foot-top">
       <img src="assets/logo/with-slogan/svg/color-logo-no-background.svg?v=5" alt="Respec Labs: It's time to level up" width="230" height="72">
       <div class="foot-links">
-        <a href="#services">Services</a><a href="#about">About</a><a href="#process">Process</a><a href="https://www.linkedin.com/in/dnanni/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="#services">Services</a><a href="#about">About</a><a href="#process">Process</a><a href="#reviews">Reviews</a><a href="https://www.linkedin.com/in/dnanni/" target="_blank" rel="noopener">LinkedIn</a>
       </div>
     </div>
     <div class="foot-bot"><span>©2026 Respec Labs, LLC. All rights reserved.</span><a class="made-with" href="https://holygrawlix.com/" target="_blank" rel="noopener" title="Holy Grawlix Games">Made with <i class="px-heart" aria-label="love"><svg viewBox="0 0 7 6" fill="currentColor" aria-hidden="true"><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="0" y="1" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="2" y="1" width="1" height="1"/><rect x="3" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="5" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="0" y="2" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="2" y="2" width="1" height="1"/><rect x="3" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="6" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="2" y="3" width="1" height="1"/><rect x="3" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="5" y="3" width="1" height="1"/><rect x="2" y="4" width="1" height="1"/><rect x="3" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="3" y="5" width="1" height="1"/></svg></i> and a lot of coffee</a></div>
@@ -552,6 +628,8 @@
       ['.profile .row', .08, ''],
       ['.quest .eyebrow, .quest h2', .1, ''],
       ['.step', .15, 'from-right'],
+      ['#reviews .sec-head .eyebrow, #reviews h2, #reviews .sec-head p', .1, ''],
+      ['.review', .1, 'pop'],
       ['.cta-box', 0, ''],
       ['.cta-copy > *', .1, ''],
       ['.contact', .25, 'from-right'],

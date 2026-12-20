@@ -41,3 +41,6 @@ Bottom right: "Made with ♥ and a lot of coffee" (pixel heart, #E8392E, same as
 
 ## Icons
 Root `/favicon.ico` (16/32/48) and `/apple-touch-icon.png` (180) exist because Safari (iPad/iPhone) requests them directly. `404.html` keeps missing files returning a real 404 instead of the homepage.
+
+## Party reviews (testimonials)
+Section `#reviews` ("Party reviews" / "Word from the party."), between About/Process and Contact; nav and footer link "Reviews". Seven quotes, Dec 2026: six LinkedIn recommendations (Austin House, Gabe Eubanks, Sam Combs, Sean Hollinshead, Chengheng Liang, Rebecca McManamy) and one by email (Bonnie, shown without surname or studio). Text kept as written apart from small typo fixes. Each card has a short pull line taken from the quote, initials instead of photos. Desktop: 3 columns (2 under 1260px); phone: swipe row.
