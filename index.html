@@ -234,6 +234,8 @@
   .reviews{display:block;columns:3;column-gap:20px}
   .review{break-inside:avoid;margin:0 0 20px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:16px;transition:border-color .2s}
   .review:hover{border-color:var(--brand)}
+  .reviews.cols{columns:auto;display:flex;gap:20px;align-items:flex-start}
+  .reviews .rcol{flex:1;min-width:0}
   .review .qm{font-family:var(--head);font-weight:700;font-size:44px;line-height:.6;height:20px;color:var(--gold)}
   .review h3{font-size:21px;line-height:1.25;letter-spacing:-.01em}
   .review blockquote p{color:var(--muted);font-size:15.5px}
@@ -490,15 +492,15 @@
     <div class="reviews">
       <figure class="review">
         <span class="qm" aria-hidden="true">“</span>
-        <h3>Someone who raises up everyone around him.</h3>
-        <blockquote><p>I had the pleasure of working with Dan at BGS over a few projects and can say he's easily one of the best people I've worked alongside. He's sharp, thoughtful, fun, and most importantly someone who raises up everyone around him. Dan was my mentor, helping me on my journey from Mid to Senior level. He would give great advice whenever I needed it, helping me understand not only the design-side but people-side of game development. He was also willing to let me try and fail on my own, which genuinely improved my abilities overall.</p><p>I learned a lot from Dan and think any team would benefit from having him.</p></blockquote>
-        <figcaption><span class="av" aria-hidden="true">AH</span><div><b>Austin House</b><span>Senior Systems Designer, Bethesda</span></div></figcaption>
+        <h3>He helped me move up to a senior position.</h3>
+        <blockquote><p>I had the privilege of working with Dan at Bethesda for more than four years.</p><p>Dan is a skilled mentor, taking the time to listen and give meaningful advice, while not afraid to give critiques when required. He helped me move up to a senior position and prepared me for my own leadership roles thanks to his mentorship.</p><p>He is also an excellent lead, trusting designers once they've earned that trust, giving them room to make their own decisions while still guiding and making sure their designs meet the goals and needs of the game. Dan is not afraid to stand up for his designs and designers. He is a pleasure to work with, with contagious energy and a positive realistic outlook. I'd be more than happy to work with Dan again in the future.</p></blockquote>
+        <figcaption><span class="av" aria-hidden="true">SC</span><div><b>Sam Combs</b><span>Creative Lead, Bethesda Game Studios</span></div></figcaption>
       </figure>
       <figure class="review">
         <span class="qm" aria-hidden="true">“</span>
-        <h3>Phenomenal career guidance.</h3>
-        <blockquote><p>As my design director, I always appreciated 1 on 1s with Dan where his decades of experience in the games industry gave me phenomenal career guidance. He took time from his very busy schedule to do his due diligence and reach out to my peers for their opinions on my strengths and weaknesses, culminating in a thorough, accurate, and valuable list of ways I can continue to grow as a game designer. He always approached these conversations from a “person first” perspective and sought to give me the best advice as an individual, which was incredibly valuable to me as I'm still fairly fresh into my career. Dan is personable, oozes creativity, and has an amazing skill at spotting problems with designs (even from basic paper maps!) long before there is anything to show in the editor.</p></blockquote>
-        <figcaption><span class="av" aria-hidden="true">GE</span><div><b>Gabe Eubanks</b><span>Level Designer, Games From Beyond</span></div></figcaption>
+        <h3>He brings out people's strengths.</h3>
+        <blockquote><p>Dan was an amazing mentor to work alongside. He has a great ability to recognize and bring out people's strengths while also creating opportunities for them to further develop and level up those skills. During my time as an associate, he was an amazing person to talk to because of how transparent and authentic he was. As an associate, it can sometimes feel intimidating to open up to those in higher positions. However, with Dan, I never felt that way. Over time, I was able to build the confidence to communicate with seniors and directors without feeling hesitant.</p></blockquote>
+        <figcaption><span class="av" aria-hidden="true">CL</span><div><b>Chengheng Liang</b><span>Level Designer, Games From Beyond</span></div></figcaption>
       </figure>
       <figure class="review">
         <span class="qm" aria-hidden="true">“</span>
@@ -508,21 +510,21 @@
       </figure>
       <figure class="review">
         <span class="qm" aria-hidden="true">“</span>
-        <h3>He helped me move up to a senior position.</h3>
-        <blockquote><p>I had the privilege of working with Dan at Bethesda for more than four years.</p><p>Dan is a skilled mentor, taking the time to listen and give meaningful advice, while not afraid to give critiques when required. He helped me move up to a senior position and prepared me for my own leadership roles thanks to his mentorship.</p><p>He is also an excellent lead, trusting designers once they've earned that trust, giving them room to make their own decisions while still guiding and making sure their designs meet the goals and needs of the game. Dan is not afraid to stand up for his designs and designers. He is a pleasure to work with, with contagious energy and a positive realistic outlook. I'd be more than happy to work with Dan again in the future.</p></blockquote>
-        <figcaption><span class="av" aria-hidden="true">SC</span><div><b>Sam Combs</b><span>Creative Lead, Bethesda Game Studios</span></div></figcaption>
+        <h3>Phenomenal career guidance.</h3>
+        <blockquote><p>As my design director, I always appreciated 1 on 1s with Dan where his decades of experience in the games industry gave me phenomenal career guidance. He took time from his very busy schedule to do his due diligence and reach out to my peers for their opinions on my strengths and weaknesses, culminating in a thorough, accurate, and valuable list of ways I can continue to grow as a game designer. He always approached these conversations from a “person first” perspective and sought to give me the best advice as an individual, which was incredibly valuable to me as I'm still fairly fresh into my career. Dan is personable, oozes creativity, and has an amazing skill at spotting problems with designs (even from basic paper maps!) long before there is anything to show in the editor.</p></blockquote>
+        <figcaption><span class="av" aria-hidden="true">GE</span><div><b>Gabe Eubanks</b><span>Level Designer, Games From Beyond</span></div></figcaption>
+      </figure>
+      <figure class="review">
+        <span class="qm" aria-hidden="true">“</span>
+        <h3>Someone who raises up everyone around him.</h3>
+        <blockquote><p>I had the pleasure of working with Dan at BGS over a few projects and can say he's easily one of the best people I've worked alongside. He's sharp, thoughtful, fun, and most importantly someone who raises up everyone around him. Dan was my mentor, helping me on my journey from Mid to Senior level. He would give great advice whenever I needed it, helping me understand not only the design-side but people-side of game development. He was also willing to let me try and fail on my own, which genuinely improved my abilities overall.</p><p>I learned a lot from Dan and think any team would benefit from having him.</p></blockquote>
+        <figcaption><span class="av" aria-hidden="true">AH</span><div><b>Austin House</b><span>Senior Systems Designer, Bethesda</span></div></figcaption>
       </figure>
       <figure class="review">
         <span class="qm" aria-hidden="true">“</span>
         <h3>Invaluable for growing my skills as a designer.</h3>
         <blockquote><p>I had the opportunity to work for Dan at Games From Beyond as a level designer, with him as my Design Director. Dan’s mentorship was invaluable for growing my skills as a designer and for putting me on a path to seniority. He has a deep pool of experience and wisdom to pull from, and is always willing to share that wisdom with those who seek it. I would 100% work with Dan again, and would consider anyone who has access to his mentorship to be lucky to have it!</p></blockquote>
         <figcaption><span class="av" aria-hidden="true">SH</span><div><b>Sean Hollinshead</b><span>Level Designer, Games From Beyond</span></div></figcaption>
-      </figure>
-      <figure class="review">
-        <span class="qm" aria-hidden="true">“</span>
-        <h3>He brings out people's strengths.</h3>
-        <blockquote><p>Dan was an amazing mentor to work alongside. He has a great ability to recognize and bring out people's strengths while also creating opportunities for them to further develop and level up those skills. During my time as an associate, he was an amazing person to talk to because of how transparent and authentic he was. As an associate, it can sometimes feel intimidating to open up to those in higher positions. However, with Dan, I never felt that way. Over time, I was able to build the confidence to communicate with seniors and directors without feeling hesitant.</p></blockquote>
-        <figcaption><span class="av" aria-hidden="true">CL</span><div><b>Chengheng Liang</b><span>Level Designer, Games From Beyond</span></div></figcaption>
       </figure>
       <figure class="review">
         <span class="qm" aria-hidden="true">“</span>
@@ -615,6 +617,27 @@
         if (window.turnstile) window.turnstile.reset();
       }
     });
+  })();
+
+  // Reviews: on wider screens, lay cards out left to right in their listed order,
+  // each one going into the shortest column, so the first row reads in order.
+  (function () {
+    var box = document.querySelector('.reviews'); if (!box) return;
+    var cards = Array.prototype.slice.call(box.querySelectorAll('.review')), cur = -1;
+    function layout() {
+      var n = innerWidth > 1260 ? 3 : innerWidth > 760 ? 2 : 0;
+      if (n === cur) return; cur = n;
+      box.innerHTML = ''; box.classList.toggle('cols', n > 0);
+      if (!n) { cards.forEach(function (c) { box.appendChild(c); }); return; }
+      var cols = [];
+      for (var i = 0; i < n; i++) { var d = document.createElement('div'); d.className = 'rcol'; box.appendChild(d); cols.push(d); }
+      cards.forEach(function (c, i) {
+        var t = i < n ? cols[i] : cols.reduce(function (a, b) { return b.offsetHeight < a.offsetHeight ? b : a; });
+        t.appendChild(c);
+      });
+    }
+    layout(); addEventListener('resize', layout);
+    if (document.fonts) document.fonts.ready.then(function () { cur = -1; layout(); });
   })();
 
   // Scroll animations: elements fade/slide in, bar marks grow, and the XP numbers count up.
